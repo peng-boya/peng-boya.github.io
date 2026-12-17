@@ -31,18 +31,14 @@ Sustainable development demands addressing two core challenges: mobilizing finan
 
 ## Working Papers
 
-### Cost Shocks and Production Reorganization: Evidence from India's Goods and Services Tax Reform
+### Tax Shocks and Production Reorganization: Evidence from India's Goods and Services Tax Reform
 
-With [Kashish Arora](https://kashisharora.info/) and [Jing Wu](https://www.jingwulab.org/) · Major Revision at *Management Science* · [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5830602) · [PDF](/files/gst.pdf)
+With [Kashish Arora](https://kashisharora.info/) and [Jing Wu](https://www.jingwulab.org/) · Major Revision at *Management Science* (Resubmitted)· [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5830602) · [PDF](/files/gst.pdf)
 
 <details>
 <summary><strong>Abstract</strong></summary>
 <p>
-Manufacturing firms routinely face exogenous cost shocks—such as taxes, tariffs, and regulatory shifts—that alter their cost structures, forcing a fundamental trade-off between reorganizing production to minimize direct costs and maintaining established production "recipes" to preserve efficiency. This paper examines this dilemma using India's 2017 Goods and Services Tax (GST) reform as a natural experiment which introduced heterogeneous effective tax changes across plants by unifying taxes and eliminating cascading input taxes.
-Leveraging granular plant-level data from 72,000 manufacturing facilities over nine years, we employ a continuous difference-in-differences (DiD) design to track plant responses. We find that plants facing larger tax increases systematically shift product portfolios toward lower-rate categories.
-We distinguish between reclassification (minor product modifications that preserve existing production capabilities) and reorganization (fundamental operational restructuring with new inputs). Resource-constrained plants favor low-cost reclassification, while larger, capital-intensive plants pursue reorganization.
-These adjustments, however, come at a steep operational cost: total factor productivity (TFP) declines by 2.2 percent for every 10 percentage-point increase in effective tax rates. This decline is driven by a "quantity-for-quality" substitution in material sourcing, where plants switch to lower-quality domestic inputs to cut costs, eroding material efficiency despite simultaneous gains in labor, capital, and inventory productivity.
-Taken together, these patterns reveal a clear cost-efficiency trade-off: plants lower their effective tax and working-capital burdens through portfolio shifts, input substitution, and leaner inventories, but accept lower production efficiency in return. Our findings provide actionable insights for managers building operational resilience and for policymakers on mitigating unintended productivity losses from heterogeneous policy shocks.
+Manufacturing firms routinely face policy shocks, such as taxes, tariffs, and regulatory shifts. While aggregate responses to these shocks are well documented in the literature, how plants adjust production is less understood. We study India’s 2017 Goods and Services Tax (GST) reform, which changed output tax rates and eliminated cascading taxes on inputs. Using item-level input and output data from 72,000 plants over nine years and a continuous difference-in-differences design, we find that plants with greater effective tax exposure shift their product portfolios toward lower-rate categories. We distinguish between reclassification (additions of products with input profiles similar to those of existing products) and reorganization (additions of products with less similar input profiles). More-exposed plants introduce more reclassified and fewer reorganized products, and the shift away from reorganization is weaker among plants with more pre-GST fixed capital. Relative to reclassifying plants, reorganizing plants change the composition of their material purchases more and increase their spending on commissioned processing. Notably, the two sides of the reform relate to different decisions: output-tax changes primarily to movement across tax brackets, and less relief from cascading input taxes to reclassification and a shift from imported to domestic inputs. Plant performance also differs by form of adjustment: predominantly reclassifying plants subsequently have weaker sales and operating margins, whereas predominantly reorganizing plants have stronger sales and profitability despite lower revenue-based total factor productivity. Managers considering a switch to lower-tax products should assess whether potential tax savings outweigh possible revenue losses and the costs of adapting production.
 </p>
 </details>
 
@@ -50,7 +46,7 @@ Taken together, these patterns reveal a clear cost-efficiency trade-off: plants 
 
 ### Global Supply Chain Rerouting in Response to the U.S.-China Trade War
 
-With [Vernon Hsu](https://www.bschool.cuhk.edu.hk/staff/hsu-vernon-ning/) and [Jing Wu](https://www.jingwulab.org/) · Major Revision at *Manufacturing & Service Operations Management* · [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4787687) · [PDF](/files/rerouting.pdf)
+With [Vernon Hsu](https://www.bschool.cuhk.edu.hk/staff/hsu-vernon-ning/) and [Jing Wu](https://www.jingwulab.org/) · Major Revision at *Manufacturing & Service Operations Management* (Resubmitted) · [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4787687) · [PDF](/files/rerouting.pdf)
 
 <details>
 <summary><strong>Abstract</strong></summary>
